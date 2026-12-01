@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,500;1,500&display=swap');
+
+.jetbrains-mono-medium {
+    font-family: "JetBrains Mono",monospace;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+body
+{
+    font-family: "JetBrains Mono",monospace;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal; 
+    text-align: center;
+}
